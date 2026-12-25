@@ -32,7 +32,7 @@ grow_vertical = 2
 
 [node name="Label" type="Label" parent="RemoveMe"]
 layout_mode = 2
-text = "Blazium is fork of godot
+text = "Blazium is built on Godot
 <More History Here>"
 horizontal_alignment = 1
 
